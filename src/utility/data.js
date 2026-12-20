@@ -83,7 +83,7 @@ export const channels = [
     { label: 'Shop', icon: shopIcon,to:"/shop" },
 ]
 export const apps = [
-    { label: 'Vidify', icon: vidifyIcon, to:"/vidifyhome"  },
+    { label: 'Vidify', icon: vidifyIcon, to:"/"  },
     { label: 'Generate Video', to:"/videogenerator" },
     { label: 'Subscription Plan',to:"/subcriptionPlan" },
 ]

@@ -58,8 +58,12 @@ function SortHeader({ label, sortKey, sort, onSort }) {
 function Pagination({ page, totalPages, onChange }) {
     const btn =
         'w-7 h-6 flex items-center justify-center rounded bg-olive-200 text-[#303030] text-xs  disabled:cursor-not-allowed cursor-pointer'
+
+
+
     return (
-        <div className="flex items-center justify-center gap-3 border-t border-olive-200 py-3 text-xs text-[#303030]">
+        <div className="flex items-center justify-center gap-3 border-t border-olive-200
+         py-3 text-xs text-[#303030]">
             <button
                 type="button"
                 className={btn}
